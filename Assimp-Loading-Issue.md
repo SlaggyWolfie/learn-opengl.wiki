@@ -48,13 +48,13 @@ GLSL Display diffuse:
 ```glsl
 fragmentColor = texture(material.texture_diffuse1, textureCoordinate);
 ```
-![Display Diffuse](https://i.imgur.com/dKBpHUK.png)
+![Unsigned int - Display Diffuse](https://i.imgur.com/dKBpHUK.png)
 
-GLSL Display specular:
+GLSL Display specular (and basically everything else):
 ```glsl
 fragmentColor = texture(material.texture_specular1, textureCoordinate);
 ```
-![Display Specular](https://i.imgur.com/dKBpHUK.png)
+![Unsigned int - Display Specular](https://i.imgur.com/dKBpHUK.png)
 
 ***
 
@@ -64,3 +64,18 @@ Changes to C++ code from above:
 ```cpp
 shader.set(address, (int)i);
 ```
+
+Diffuse:
+```glsl
+fragmentColor = texture(material.texture_diffuse1, textureCoordinate);
+```
+![Signed Int - Display Diffuse](https://i.imgur.com/nGg9nLs.png)
+
+Cool, so that works. 
+
+Specular:
+
+```glsl
+fragmentColor = texture(material.texture_specular1, textureCoordinate);
+```
+
